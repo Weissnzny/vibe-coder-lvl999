@@ -1,6 +1,7 @@
 # Vibe Coder Lvl 999 — a Claude Code skill for people who are not engineers
 
 [![skills.sh](https://skills.sh/b/Weissnzny/vibe-coder-lvl999)](https://skills.sh/Weissnzny/vibe-coder-lvl999)
+[![Listed on Claude Code Marketplace](https://www.claudemarketplace.net/badge/listed.svg)](https://www.claudemarketplace.net/skills/vibe-coder-lvl999)
 
 You build with AI. You are not a developer. Claude keeps asking questions you can't judge, in
 paragraphs you can't finish, and you're never sure which git button is safe to press.
